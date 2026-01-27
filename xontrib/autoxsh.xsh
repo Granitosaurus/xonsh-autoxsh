@@ -35,7 +35,7 @@ def auto_cd(olddir, newdir, **kw):
             with open(_IGNORE_FILE, 'a') as ignore_file:
                 ignore_file.write('{}\n'.format(target))
     if authorized:
-        source @(target)
+        source -e @(target)
 
 __all__ = ()
 __version__ = 0.4
